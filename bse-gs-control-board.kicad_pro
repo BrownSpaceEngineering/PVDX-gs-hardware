@@ -642,7 +642,7 @@
       "intersheets_ref_suffix": "",
       "junction_size_choice": 3,
       "label_size_ratio": 0.3,
-      "operating_point_overlay_i_precision": 3,
+      "operating_point_overlay_i_precision": 1,
       "operating_point_overlay_i_range": "~A",
       "operating_point_overlay_v_precision": 3,
       "operating_point_overlay_v_range": "~V",
@@ -685,7 +685,7 @@
         "uuid": "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
       }
     ],
-    "used_designators": "#FLG3-4,J4,D1-2,C1,#PWR6-11,Q1,TP1-3,U1-2,R1",
+    "used_designators": "#FLG3-4,J4,J6-7,D1-2,D9,D12,C1,C3-4,C7,C9,#PWR6-30,Q1-3,Q9-10,TP1-9,U1-3,U7,U12-16,R1,R7-8,R13-14,R18-19,R24-25,R30,R34,R36,R39,R42,R45",
     "variants": []
   },
   "sheets": [
