@@ -7255,7 +7255,7 @@
 		)
 		(uuid "93bab1c9-77fe-4de7-962a-a15940f2142e")
 	)
-	(text "t ≈ 0.45·R·C ≈ 212 ms. \nProvisional, set after bench test"
+	(text "t ≈ 0.45·R·C ≈ 198 ms. \nProvisional, set after bench test"
 		(exclude_from_sim no)
 		(at 132.08 75.184 0)
 		(effects
@@ -7475,6 +7475,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "356b5870-25dc-4e23-86df-e7029b421244")
+	)
+	(junction
+		(at 149.86 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "40a0eae5-02a7-400c-bbbb-b6d943b6a762")
 	)
 	(junction
 		(at 316.23 195.58)
@@ -8550,6 +8556,16 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 87.63) (xy 149.86 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d53a269-7ce8-41ea-bf08-8e02430a3b40")
+	)
+	(wire
+		(pts
 			(xy 245.11 281.94) (xy 256.54 281.94)
 		)
 		(stroke
@@ -8897,6 +8913,16 @@
 			(type default)
 		)
 		(uuid "62bf9730-4442-4f0a-88c2-44441b29b0b5")
+	)
+	(wire
+		(pts
+			(xy 134.62 80.01) (xy 149.86 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63c093de-6b2a-4da0-be82-39e126415eb3")
 	)
 	(wire
 		(pts
@@ -11765,7 +11791,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 149.352 118.11 90)
 			(hide yes)
 			(show_name no)
@@ -11847,7 +11873,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
 			(at 195.58 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -12004,7 +12030,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 267.97 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -12120,7 +12146,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 95.25 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -12178,10 +12204,10 @@
 			(uuid "62e73400-ca12-486c-b5e4-2699f5ae6976")
 		)
 		(pin "7"
-			(uuid "bc498ad2-0dd9-4b9f-b2cb-7f6f7acaa10d")
+			(uuid "bc498ad2-0dd9-4b9f-b2cb-7f6f7acaa10e")
 		)
 		(pin "14"
-			(uuid "c03c06af-4871-4079-b6b9-d54174b6f45d")
+			(uuid "c03c06af-4871-4079-b6b9-d54174b6f45e")
 		)
 		(pin "2"
 			(uuid "8cb4e264-8b1a-4245-94f5-bf94866d1598")
@@ -12236,7 +12262,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 270.51 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -12353,7 +12379,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
 			(at 100.33 210.185 0)
 			(hide yes)
 			(show_name no)
@@ -12441,7 +12467,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
 			(at 321.31 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -12598,7 +12624,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 325.882 152.4 90)
 			(hide yes)
 			(show_name no)
@@ -12756,7 +12782,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
 			(at 177.8 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -13034,7 +13060,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 329.8952 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -13194,7 +13220,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 			(at 207.01 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -13287,7 +13313,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 177.292 176.53 90)
 			(hide yes)
 			(show_name no)
@@ -13369,7 +13395,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
 			(at 190.5 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -13447,7 +13473,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 40.132 262.89 90)
 			(hide yes)
 			(show_name no)
@@ -13607,7 +13633,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
 			(at 365.76 125.095 0)
 			(hide yes)
 			(show_name no)
@@ -13695,7 +13721,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 341.122 179.07 90)
 			(hide yes)
 			(show_name no)
@@ -13776,7 +13802,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 40.132 234.95 90)
 			(hide yes)
 			(show_name no)
@@ -13856,7 +13882,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 176.53 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -13899,37 +13925,37 @@
 			(uuid "8aede4c1-5100-4cbd-ac81-4a39c9111304")
 		)
 		(pin "11"
-			(uuid "83e70591-1576-4440-bf3f-3cbb1d6391f3")
+			(uuid "83e70591-1576-4440-bf3f-3cbb1d6391f4")
 		)
 		(pin "12"
-			(uuid "576fadfe-7d59-4312-aada-84fe5349f108")
+			(uuid "576fadfe-7d59-4312-aada-84fe5349f109")
 		)
 		(pin "13"
-			(uuid "e1e9bbb9-ffbc-47a0-ac54-8918a5313139")
+			(uuid "e1e9bbb9-ffbc-47a0-ac54-8918a531313a")
 		)
 		(pin "4"
-			(uuid "e59d1d7c-3308-48cf-a584-c11d450e4b77")
+			(uuid "e59d1d7c-3308-48cf-a584-c11d450e4b78")
 		)
 		(pin "5"
-			(uuid "f6a43dff-6d70-478f-9213-af3b56f83f15")
+			(uuid "f6a43dff-6d70-478f-9213-af3b56f83f16")
 		)
 		(pin "6"
-			(uuid "e9575348-d80b-410b-90ad-c33c7c8a493b")
+			(uuid "e9575348-d80b-410b-90ad-c33c7c8a493c")
 		)
 		(pin "8"
-			(uuid "557c09ea-9408-413e-8519-76b3c21566c3")
+			(uuid "557c09ea-9408-413e-8519-76b3c21566c4")
 		)
 		(pin "9"
-			(uuid "4db180c0-eff1-4c42-8083-56d25053a323")
+			(uuid "4db180c0-eff1-4c42-8083-56d25053a324")
 		)
 		(pin "10"
-			(uuid "5aa800d2-cc69-4b7e-8654-401f89bc9bb9")
+			(uuid "5aa800d2-cc69-4b7e-8654-401f89bc9bba")
 		)
 		(pin "7"
-			(uuid "9410687e-649c-477e-b134-e1ce24c11d4f")
+			(uuid "9410687e-649c-477e-b134-e1ce24c11d50")
 		)
 		(pin "14"
-			(uuid "ecd9675e-763c-4e7c-bd6c-a4f53ad7b9f4")
+			(uuid "ecd9675e-763c-4e7c-bd6c-a4f53ad7b9f5")
 		)
 		(instances
 			(project "bse-gs-control-board"
@@ -13971,7 +13997,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
 			(at 388.62 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -14127,7 +14153,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 293.0652 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -14207,7 +14233,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 177.8 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -14289,7 +14315,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 164.592 176.53 90)
 			(hide yes)
 			(show_name no)
@@ -14371,7 +14397,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
 			(at 194.31 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -14606,7 +14632,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 83.312 243.84 90)
 			(hide yes)
 			(show_name no)
@@ -14686,7 +14712,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 251.46 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -14726,13 +14752,13 @@
 			(uuid "7eb8d9b2-5fbe-40ca-b18c-20287bc63c04")
 		)
 		(pin "8"
-			(uuid "c59ccc20-ad80-4566-bfbe-b9be44148b43")
+			(uuid "c59ccc20-ad80-4566-bfbe-b9be44148b44")
 		)
 		(pin "9"
-			(uuid "5ecfa0e3-8577-4bf1-9c05-8b32ac8d5354")
+			(uuid "5ecfa0e3-8577-4bf1-9c05-8b32ac8d5355")
 		)
 		(pin "10"
-			(uuid "f0fd144f-f98f-4140-b604-a233e683f00b")
+			(uuid "f0fd144f-f98f-4140-b604-a233e683f00c")
 		)
 		(pin "11"
 			(uuid "1c5f415b-0cec-47c7-99bc-44db7d47c104")
@@ -14744,10 +14770,10 @@
 			(uuid "584761cb-ba3b-41b2-9a02-db69d701732a")
 		)
 		(pin "7"
-			(uuid "bc498ad2-0dd9-4b9f-b2cb-7f6f7acaa10e")
+			(uuid "bc498ad2-0dd9-4b9f-b2cb-7f6f7acaa10f")
 		)
 		(pin "14"
-			(uuid "c03c06af-4871-4079-b6b9-d54174b6f45e")
+			(uuid "c03c06af-4871-4079-b6b9-d54174b6f45f")
 		)
 		(pin "2"
 			(uuid "75a2fa3e-c076-4020-b6b1-9b6098d20e5d")
@@ -14804,7 +14830,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 153.162 261.62 90)
 			(hide yes)
 			(show_name no)
@@ -14885,7 +14911,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 49.022 172.72 90)
 			(hide yes)
 			(show_name no)
@@ -14967,7 +14993,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 341.122 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -15127,7 +15153,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 			(at 153.67 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -15220,7 +15246,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
 			(at 189.23 204.47 0)
 			(hide yes)
 			(show_name no)
@@ -15297,7 +15323,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 322.58 86.868 90)
 			(hide yes)
 			(show_name no)
@@ -15456,7 +15482,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 40.132 205.74 90)
 			(hide yes)
 			(show_name no)
@@ -15694,7 +15720,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 121.412 176.53 90)
 			(hide yes)
 			(show_name no)
@@ -15776,7 +15802,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
 			(at 378.46 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -15898,7 +15924,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 176.53 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -15932,40 +15958,40 @@
 			)
 		)
 		(pin "1"
-			(uuid "4f6d0925-30c1-44d2-bc95-6af3907bc004")
+			(uuid "4f6d0925-30c1-44d2-bc95-6af3907bc005")
 		)
 		(pin "6"
 			(uuid "1c88bdb2-8297-421c-80e0-8863248e420b")
 		)
 		(pin "8"
-			(uuid "7c752fdb-1416-4cc1-aaaa-5e5fc992c95c")
+			(uuid "7c752fdb-1416-4cc1-aaaa-5e5fc992c95d")
 		)
 		(pin "9"
-			(uuid "1f79b3bb-93eb-4dc0-a2e5-17503734d093")
+			(uuid "1f79b3bb-93eb-4dc0-a2e5-17503734d094")
 		)
 		(pin "10"
-			(uuid "e155abb2-64f3-475e-ab6d-2cfce835f4da")
+			(uuid "e155abb2-64f3-475e-ab6d-2cfce835f4db")
 		)
 		(pin "11"
-			(uuid "8d623f9a-e0a4-45af-817d-066f775cce43")
+			(uuid "8d623f9a-e0a4-45af-817d-066f775cce44")
 		)
 		(pin "12"
-			(uuid "2830fe99-8ec1-46e1-b621-43a2ded10f45")
+			(uuid "2830fe99-8ec1-46e1-b621-43a2ded10f46")
 		)
 		(pin "13"
-			(uuid "62e73400-ca12-486c-b5e4-2699f5ae6976")
+			(uuid "62e73400-ca12-486c-b5e4-2699f5ae6977")
 		)
 		(pin "7"
-			(uuid "bc498ad2-0dd9-4b9f-b2cb-7f6f7acaa10d")
+			(uuid "bc498ad2-0dd9-4b9f-b2cb-7f6f7acaa110")
 		)
 		(pin "14"
-			(uuid "c03c06af-4871-4079-b6b9-d54174b6f45d")
+			(uuid "c03c06af-4871-4079-b6b9-d54174b6f460")
 		)
 		(pin "2"
-			(uuid "8cb4e264-8b1a-4245-94f5-bf94866d1598")
+			(uuid "8cb4e264-8b1a-4245-94f5-bf94866d1599")
 		)
 		(pin "3"
-			(uuid "8c7a0e55-1ac7-4f29-b35b-bd04bafb2478")
+			(uuid "8c7a0e55-1ac7-4f29-b35b-bd04bafb2479")
 		)
 		(pin "4"
 			(uuid "523e1fa0-bf9b-44c7-872a-68a657db3598")
@@ -16170,7 +16196,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 95.25 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -16204,46 +16230,46 @@
 			)
 		)
 		(pin "1"
-			(uuid "ae71499f-49be-4518-9de2-aecea444f63d")
+			(uuid "ae71499f-49be-4518-9de2-aecea444f63f")
 		)
 		(pin "6"
-			(uuid "fc228ff4-9edf-4cde-b350-61c855922838")
+			(uuid "fc228ff4-9edf-4cde-b350-61c855922839")
 		)
 		(pin "8"
-			(uuid "7c752fdb-1416-4cc1-aaaa-5e5fc992c95c")
+			(uuid "7c752fdb-1416-4cc1-aaaa-5e5fc992c95e")
 		)
 		(pin "9"
-			(uuid "1f79b3bb-93eb-4dc0-a2e5-17503734d093")
+			(uuid "1f79b3bb-93eb-4dc0-a2e5-17503734d095")
 		)
 		(pin "10"
-			(uuid "e155abb2-64f3-475e-ab6d-2cfce835f4da")
+			(uuid "e155abb2-64f3-475e-ab6d-2cfce835f4dc")
 		)
 		(pin "11"
-			(uuid "8d623f9a-e0a4-45af-817d-066f775cce43")
+			(uuid "8d623f9a-e0a4-45af-817d-066f775cce45")
 		)
 		(pin "12"
-			(uuid "2830fe99-8ec1-46e1-b621-43a2ded10f45")
+			(uuid "2830fe99-8ec1-46e1-b621-43a2ded10f47")
 		)
 		(pin "13"
-			(uuid "62e73400-ca12-486c-b5e4-2699f5ae6976")
+			(uuid "62e73400-ca12-486c-b5e4-2699f5ae6978")
 		)
 		(pin "7"
-			(uuid "bc498ad2-0dd9-4b9f-b2cb-7f6f7acaa10d")
+			(uuid "bc498ad2-0dd9-4b9f-b2cb-7f6f7acaa111")
 		)
 		(pin "14"
-			(uuid "c03c06af-4871-4079-b6b9-d54174b6f45d")
+			(uuid "c03c06af-4871-4079-b6b9-d54174b6f461")
 		)
 		(pin "2"
-			(uuid "75a2fa3e-c076-4020-b6b1-9b6098d20e5c")
+			(uuid "75a2fa3e-c076-4020-b6b1-9b6098d20e5e")
 		)
 		(pin "3"
-			(uuid "8ea0ab3c-1753-487a-88b2-63b3bc2cf373")
+			(uuid "8ea0ab3c-1753-487a-88b2-63b3bc2cf375")
 		)
 		(pin "4"
-			(uuid "3ce5d88e-3b6f-4e25-a971-f31ce682ef22")
+			(uuid "3ce5d88e-3b6f-4e25-a971-f31ce682ef23")
 		)
 		(pin "5"
-			(uuid "b84a5ac0-f2cd-4be2-bfe9-726ace2833c3")
+			(uuid "b84a5ac0-f2cd-4be2-bfe9-726ace2833c4")
 		)
 		(instances
 			(project "bse-gs-control-board"
@@ -16366,7 +16392,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
 			(at 345.44 197.485 0)
 			(hide yes)
 			(show_name no)
@@ -16454,7 +16480,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
 			(at 393.7 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -16690,7 +16716,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 35.56 232.918 90)
 			(hide yes)
 			(show_name no)
@@ -16771,7 +16797,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
 			(at 101.6 238.125 0)
 			(hide yes)
 			(show_name no)
@@ -16937,7 +16963,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 			(at 194.31 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -17028,7 +17054,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 270.51 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -17071,37 +17097,37 @@
 			(uuid "668bc5df-8ff9-4efa-ae07-96719e24777d")
 		)
 		(pin "11"
-			(uuid "83e70591-1576-4440-bf3f-3cbb1d6391f3")
+			(uuid "83e70591-1576-4440-bf3f-3cbb1d6391f5")
 		)
 		(pin "12"
-			(uuid "576fadfe-7d59-4312-aada-84fe5349f108")
+			(uuid "576fadfe-7d59-4312-aada-84fe5349f10a")
 		)
 		(pin "13"
-			(uuid "e1e9bbb9-ffbc-47a0-ac54-8918a5313139")
+			(uuid "e1e9bbb9-ffbc-47a0-ac54-8918a531313b")
 		)
 		(pin "4"
-			(uuid "e59d1d7c-3308-48cf-a584-c11d450e4b77")
+			(uuid "e59d1d7c-3308-48cf-a584-c11d450e4b79")
 		)
 		(pin "5"
-			(uuid "f6a43dff-6d70-478f-9213-af3b56f83f15")
+			(uuid "f6a43dff-6d70-478f-9213-af3b56f83f17")
 		)
 		(pin "6"
-			(uuid "e9575348-d80b-410b-90ad-c33c7c8a493b")
+			(uuid "e9575348-d80b-410b-90ad-c33c7c8a493d")
 		)
 		(pin "8"
-			(uuid "557c09ea-9408-413e-8519-76b3c21566c3")
+			(uuid "557c09ea-9408-413e-8519-76b3c21566c5")
 		)
 		(pin "9"
-			(uuid "4db180c0-eff1-4c42-8083-56d25053a323")
+			(uuid "4db180c0-eff1-4c42-8083-56d25053a325")
 		)
 		(pin "10"
-			(uuid "5aa800d2-cc69-4b7e-8654-401f89bc9bb9")
+			(uuid "5aa800d2-cc69-4b7e-8654-401f89bc9bbb")
 		)
 		(pin "7"
-			(uuid "9410687e-649c-477e-b134-e1ce24c11d4f")
+			(uuid "9410687e-649c-477e-b134-e1ce24c11d51")
 		)
 		(pin "14"
-			(uuid "ecd9675e-763c-4e7c-bd6c-a4f53ad7b9f4")
+			(uuid "ecd9675e-763c-4e7c-bd6c-a4f53ad7b9f6")
 		)
 		(instances
 			(project "bse-gs-control-board"
@@ -17144,7 +17170,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
 			(at 237.49 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -17304,7 +17330,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 192.532 176.53 90)
 			(hide yes)
 			(show_name no)
@@ -17386,7 +17412,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
 			(at 365.76 70.485 0)
 			(hide yes)
 			(show_name no)
@@ -17629,7 +17655,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 196.5452 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -17711,7 +17737,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 			(at 261.62 276.86 0)
 			(hide yes)
 			(show_name no)
@@ -17799,7 +17825,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
 			(at 321.31 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -17878,7 +17904,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 341.63 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -17921,31 +17947,31 @@
 			(uuid "196fc766-29dc-45ea-a877-0fd88e25cf97")
 		)
 		(pin "11"
-			(uuid "83e70591-1576-4440-bf3f-3cbb1d6391f3")
+			(uuid "83e70591-1576-4440-bf3f-3cbb1d6391f6")
 		)
 		(pin "12"
-			(uuid "576fadfe-7d59-4312-aada-84fe5349f108")
+			(uuid "576fadfe-7d59-4312-aada-84fe5349f10b")
 		)
 		(pin "13"
-			(uuid "e1e9bbb9-ffbc-47a0-ac54-8918a5313139")
+			(uuid "e1e9bbb9-ffbc-47a0-ac54-8918a531313c")
 		)
 		(pin "4"
-			(uuid "e59d1d7c-3308-48cf-a584-c11d450e4b77")
+			(uuid "e59d1d7c-3308-48cf-a584-c11d450e4b7a")
 		)
 		(pin "5"
-			(uuid "f6a43dff-6d70-478f-9213-af3b56f83f15")
+			(uuid "f6a43dff-6d70-478f-9213-af3b56f83f18")
 		)
 		(pin "6"
-			(uuid "e9575348-d80b-410b-90ad-c33c7c8a493b")
+			(uuid "e9575348-d80b-410b-90ad-c33c7c8a493e")
 		)
 		(pin "8"
-			(uuid "557c09ea-9408-413e-8519-76b3c21566c3")
+			(uuid "557c09ea-9408-413e-8519-76b3c21566c6")
 		)
 		(pin "9"
-			(uuid "4db180c0-eff1-4c42-8083-56d25053a323")
+			(uuid "4db180c0-eff1-4c42-8083-56d25053a326")
 		)
 		(pin "10"
-			(uuid "5aa800d2-cc69-4b7e-8654-401f89bc9bb9")
+			(uuid "5aa800d2-cc69-4b7e-8654-401f89bc9bbc")
 		)
 		(pin "7"
 			(uuid "71707b49-d29a-4641-aed1-93899fdb03fa")
@@ -18304,7 +18330,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 203.2 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -18464,7 +18490,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 304.8 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -18498,7 +18524,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "4f6d0925-30c1-44d2-bc95-6af3907bc004")
+			(uuid "4f6d0925-30c1-44d2-bc95-6af3907bc006")
 		)
 		(pin "6"
 			(uuid "0d2a0f6b-9060-4c1e-a934-67c8cc85467c")
@@ -18513,13 +18539,13 @@
 			(uuid "e99ff4f1-9bcf-4a74-85fc-077378f2159f")
 		)
 		(pin "11"
-			(uuid "8d623f9a-e0a4-45af-817d-066f775cce43")
+			(uuid "8d623f9a-e0a4-45af-817d-066f775cce46")
 		)
 		(pin "12"
-			(uuid "2830fe99-8ec1-46e1-b621-43a2ded10f45")
+			(uuid "2830fe99-8ec1-46e1-b621-43a2ded10f48")
 		)
 		(pin "13"
-			(uuid "62e73400-ca12-486c-b5e4-2699f5ae6976")
+			(uuid "62e73400-ca12-486c-b5e4-2699f5ae6979")
 		)
 		(pin "7"
 			(uuid "389a93f1-ed14-496b-b779-3ab3d3523840")
@@ -18528,10 +18554,10 @@
 			(uuid "076d0225-22e0-4a56-816e-1d210cbf5769")
 		)
 		(pin "2"
-			(uuid "8cb4e264-8b1a-4245-94f5-bf94866d1598")
+			(uuid "8cb4e264-8b1a-4245-94f5-bf94866d159a")
 		)
 		(pin "3"
-			(uuid "8c7a0e55-1ac7-4f29-b35b-bd04bafb2478")
+			(uuid "8c7a0e55-1ac7-4f29-b35b-bd04bafb247a")
 		)
 		(pin "4"
 			(uuid "ae3338de-8f62-46ff-9338-b31833c7d557")
@@ -18581,7 +18607,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
 			(at 54.61 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -18738,7 +18764,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
 			(at 345.44 86.995 0)
 			(hide yes)
 			(show_name no)
@@ -18982,7 +19008,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 153.162 269.24 90)
 			(hide yes)
 			(show_name no)
@@ -19064,7 +19090,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMA"
+		(property "Footprint" "Diode_SMD:D_SMA_Handsoldering"
 			(at 110.49 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -19145,7 +19171,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 49.022 109.22 90)
 			(hide yes)
 			(show_name no)
@@ -19227,7 +19253,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 			(at 135.89 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -19387,7 +19413,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "220k"
 			(at 152.4 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19398,7 +19424,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 148.082 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -19636,7 +19662,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
 			(at 365.76 180.975 0)
 			(hide yes)
 			(show_name no)
@@ -19724,7 +19750,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
 			(at 227.33 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -19881,7 +19907,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
 			(at 393.7 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -19961,7 +19987,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 35.56 138.938 90)
 			(hide yes)
 			(show_name no)
@@ -20197,7 +20223,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 176.53 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -20231,46 +20257,46 @@
 			)
 		)
 		(pin "1"
-			(uuid "4f6d0925-30c1-44d2-bc95-6af3907bc004")
+			(uuid "4f6d0925-30c1-44d2-bc95-6af3907bc007")
 		)
 		(pin "6"
-			(uuid "0d2a0f6b-9060-4c1e-a934-67c8cc85467c")
+			(uuid "0d2a0f6b-9060-4c1e-a934-67c8cc85467d")
 		)
 		(pin "8"
-			(uuid "7c752fdb-1416-4cc1-aaaa-5e5fc992c95c")
+			(uuid "7c752fdb-1416-4cc1-aaaa-5e5fc992c95f")
 		)
 		(pin "9"
-			(uuid "1f79b3bb-93eb-4dc0-a2e5-17503734d093")
+			(uuid "1f79b3bb-93eb-4dc0-a2e5-17503734d096")
 		)
 		(pin "10"
-			(uuid "e155abb2-64f3-475e-ab6d-2cfce835f4da")
+			(uuid "e155abb2-64f3-475e-ab6d-2cfce835f4dd")
 		)
 		(pin "11"
-			(uuid "8d623f9a-e0a4-45af-817d-066f775cce43")
+			(uuid "8d623f9a-e0a4-45af-817d-066f775cce47")
 		)
 		(pin "12"
-			(uuid "2830fe99-8ec1-46e1-b621-43a2ded10f45")
+			(uuid "2830fe99-8ec1-46e1-b621-43a2ded10f49")
 		)
 		(pin "13"
-			(uuid "62e73400-ca12-486c-b5e4-2699f5ae6976")
+			(uuid "62e73400-ca12-486c-b5e4-2699f5ae697a")
 		)
 		(pin "7"
-			(uuid "bc498ad2-0dd9-4b9f-b2cb-7f6f7acaa10d")
+			(uuid "bc498ad2-0dd9-4b9f-b2cb-7f6f7acaa112")
 		)
 		(pin "14"
-			(uuid "c03c06af-4871-4079-b6b9-d54174b6f45d")
+			(uuid "c03c06af-4871-4079-b6b9-d54174b6f462")
 		)
 		(pin "2"
-			(uuid "8cb4e264-8b1a-4245-94f5-bf94866d1598")
+			(uuid "8cb4e264-8b1a-4245-94f5-bf94866d159b")
 		)
 		(pin "3"
-			(uuid "8c7a0e55-1ac7-4f29-b35b-bd04bafb2478")
+			(uuid "8c7a0e55-1ac7-4f29-b35b-bd04bafb247b")
 		)
 		(pin "4"
-			(uuid "ae3338de-8f62-46ff-9338-b31833c7d557")
+			(uuid "ae3338de-8f62-46ff-9338-b31833c7d558")
 		)
 		(pin "5"
-			(uuid "e585ec38-714d-426e-8c22-4a42f3370444")
+			(uuid "e585ec38-714d-426e-8c22-4a42f3370445")
 		)
 		(instances
 			(project "bse-gs-control-board"
@@ -20315,7 +20341,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 134.112 176.53 90)
 			(hide yes)
 			(show_name no)
@@ -20397,7 +20423,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 205.232 176.53 90)
 			(hide yes)
 			(show_name no)
@@ -20477,7 +20503,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
 			(at 35.56 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -20554,7 +20580,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 233.68 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -20588,10 +20614,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "4f6d0925-30c1-44d2-bc95-6af3907bc004")
+			(uuid "4f6d0925-30c1-44d2-bc95-6af3907bc008")
 		)
 		(pin "6"
-			(uuid "0d2a0f6b-9060-4c1e-a934-67c8cc85467c")
+			(uuid "0d2a0f6b-9060-4c1e-a934-67c8cc85467e")
 		)
 		(pin "8"
 			(uuid "728c340b-8e38-4339-927d-91ca68cfc8bf")
@@ -20603,31 +20629,31 @@
 			(uuid "77f7743b-ae20-4e45-9fc8-e8bcf31129c8")
 		)
 		(pin "11"
-			(uuid "8d623f9a-e0a4-45af-817d-066f775cce43")
+			(uuid "8d623f9a-e0a4-45af-817d-066f775cce48")
 		)
 		(pin "12"
-			(uuid "2830fe99-8ec1-46e1-b621-43a2ded10f45")
+			(uuid "2830fe99-8ec1-46e1-b621-43a2ded10f4a")
 		)
 		(pin "13"
-			(uuid "62e73400-ca12-486c-b5e4-2699f5ae6976")
+			(uuid "62e73400-ca12-486c-b5e4-2699f5ae697b")
 		)
 		(pin "7"
-			(uuid "bc498ad2-0dd9-4b9f-b2cb-7f6f7acaa10d")
+			(uuid "bc498ad2-0dd9-4b9f-b2cb-7f6f7acaa113")
 		)
 		(pin "14"
-			(uuid "c03c06af-4871-4079-b6b9-d54174b6f45d")
+			(uuid "c03c06af-4871-4079-b6b9-d54174b6f463")
 		)
 		(pin "2"
-			(uuid "8cb4e264-8b1a-4245-94f5-bf94866d1598")
+			(uuid "8cb4e264-8b1a-4245-94f5-bf94866d159c")
 		)
 		(pin "3"
-			(uuid "8c7a0e55-1ac7-4f29-b35b-bd04bafb2478")
+			(uuid "8c7a0e55-1ac7-4f29-b35b-bd04bafb247c")
 		)
 		(pin "4"
-			(uuid "ae3338de-8f62-46ff-9338-b31833c7d557")
+			(uuid "ae3338de-8f62-46ff-9338-b31833c7d559")
 		)
 		(pin "5"
-			(uuid "e585ec38-714d-426e-8c22-4a42f3370444")
+			(uuid "e585ec38-714d-426e-8c22-4a42f3370446")
 		)
 		(instances
 			(project "bse-gs-control-board"
@@ -20748,7 +20774,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
 			(at 176.53 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -20907,7 +20933,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 256.2352 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -20989,7 +21015,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
 			(at 264.16 224.79 0)
 			(hide yes)
 			(show_name no)
@@ -21080,7 +21106,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 			(at 179.07 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -21171,7 +21197,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 35.56 170.688 90)
 			(hide yes)
 			(show_name no)
@@ -21253,7 +21279,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 151.892 176.53 90)
 			(hide yes)
 			(show_name no)
@@ -21413,7 +21439,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 341.122 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -21573,7 +21599,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
 			(at 53.34 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -21619,6 +21645,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 134.62 83.82 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "af81cfb1-ce3a-49a4-8211-52a3a68a0878")
+		(property "Reference" "C7"
+			(at 138.43 82.5499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1u FILM"
+			(at 138.43 85.0899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm"
+			(at 133.6548 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 134.62 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e9975dc6-3737-44af-b5c4-be9de750dd31")
+		)
+		(pin "1"
+			(uuid "bba962da-35b8-4dc1-9675-92add8d89fa7")
+		)
+		(instances
+			(project "bse-gs-control-board"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 322.58 139.7 90)
 		(unit 1)
@@ -21650,7 +21758,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 322.58 141.478 90)
 			(hide yes)
 			(show_name no)
@@ -21730,7 +21838,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 95.25 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -21767,31 +21875,31 @@
 			(uuid "6d45bb64-b918-4540-b928-4a51f6cf40d5")
 		)
 		(pin "6"
-			(uuid "1c88bdb2-8297-421c-80e0-8863248e420b")
+			(uuid "1c88bdb2-8297-421c-80e0-8863248e420c")
 		)
 		(pin "8"
-			(uuid "7c752fdb-1416-4cc1-aaaa-5e5fc992c95c")
+			(uuid "7c752fdb-1416-4cc1-aaaa-5e5fc992c960")
 		)
 		(pin "9"
-			(uuid "1f79b3bb-93eb-4dc0-a2e5-17503734d093")
+			(uuid "1f79b3bb-93eb-4dc0-a2e5-17503734d097")
 		)
 		(pin "10"
-			(uuid "e155abb2-64f3-475e-ab6d-2cfce835f4da")
+			(uuid "e155abb2-64f3-475e-ab6d-2cfce835f4de")
 		)
 		(pin "11"
-			(uuid "8d623f9a-e0a4-45af-817d-066f775cce43")
+			(uuid "8d623f9a-e0a4-45af-817d-066f775cce49")
 		)
 		(pin "12"
-			(uuid "2830fe99-8ec1-46e1-b621-43a2ded10f45")
+			(uuid "2830fe99-8ec1-46e1-b621-43a2ded10f4b")
 		)
 		(pin "13"
-			(uuid "62e73400-ca12-486c-b5e4-2699f5ae6976")
+			(uuid "62e73400-ca12-486c-b5e4-2699f5ae697c")
 		)
 		(pin "7"
-			(uuid "bc498ad2-0dd9-4b9f-b2cb-7f6f7acaa10d")
+			(uuid "bc498ad2-0dd9-4b9f-b2cb-7f6f7acaa114")
 		)
 		(pin "14"
-			(uuid "c03c06af-4871-4079-b6b9-d54174b6f45d")
+			(uuid "c03c06af-4871-4079-b6b9-d54174b6f464")
 		)
 		(pin "2"
 			(uuid "ffd5e90f-2da4-464e-9036-c39531e6b69e")
@@ -21800,10 +21908,10 @@
 			(uuid "6346aa0b-0b6c-4817-bedd-658367415b19")
 		)
 		(pin "4"
-			(uuid "523e1fa0-bf9b-44c7-872a-68a657db3598")
+			(uuid "523e1fa0-bf9b-44c7-872a-68a657db3599")
 		)
 		(pin "5"
-			(uuid "640ac7fc-1963-43a4-8b8a-59bed3f0ec63")
+			(uuid "640ac7fc-1963-43a4-8b8a-59bed3f0ec64")
 		)
 		(instances
 			(project "bse-gs-control-board"
@@ -21848,7 +21956,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 			(at 123.19 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -21940,7 +22048,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 366.7252 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -22019,7 +22127,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
 			(at 388.62 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -22096,7 +22204,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 35.56 107.188 90)
 			(hide yes)
 			(show_name no)
@@ -22178,7 +22286,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
 			(at 345.44 141.605 0)
 			(hide yes)
 			(show_name no)
@@ -22420,7 +22528,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 81.28 210.058 90)
 			(hide yes)
 			(show_name no)
@@ -22579,7 +22687,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal"
 			(at 261.62 257.81 0)
 			(hide yes)
 			(show_name no)
@@ -22666,7 +22774,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 49.022 140.97 90)
 			(hide yes)
 			(show_name no)
@@ -22748,7 +22856,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
 			(at 243.84 85.725 0)
 			(hide yes)
 			(show_name no)
@@ -22834,7 +22942,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 35.56 260.858 90)
 			(hide yes)
 			(show_name no)
@@ -22916,7 +23024,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
 			(at 321.31 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -23072,7 +23180,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
 			(at 52.07 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -23150,7 +23258,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
 			(at 133.35 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -23237,7 +23345,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
 			(at 26.67 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -23315,7 +23423,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
 			(at 54.61 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -23394,7 +23502,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
 			(at 393.7 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -23476,7 +23584,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 83.312 215.9 90)
 			(hide yes)
 			(show_name no)
@@ -23634,7 +23742,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 233.68 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -23668,10 +23776,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "ae71499f-49be-4518-9de2-aecea444f63d")
+			(uuid "ae71499f-49be-4518-9de2-aecea444f640")
 		)
 		(pin "6"
-			(uuid "7eb8d9b2-5fbe-40ca-b18c-20287bc63c03")
+			(uuid "7eb8d9b2-5fbe-40ca-b18c-20287bc63c05")
 		)
 		(pin "8"
 			(uuid "c95b656f-607d-4622-b3f6-36ffe8558d29")
@@ -23683,31 +23791,31 @@
 			(uuid "9edf0558-f6d6-4e43-b9fd-e4b900c5231f")
 		)
 		(pin "11"
-			(uuid "8d623f9a-e0a4-45af-817d-066f775cce43")
+			(uuid "8d623f9a-e0a4-45af-817d-066f775cce4a")
 		)
 		(pin "12"
-			(uuid "2830fe99-8ec1-46e1-b621-43a2ded10f45")
+			(uuid "2830fe99-8ec1-46e1-b621-43a2ded10f4c")
 		)
 		(pin "13"
-			(uuid "62e73400-ca12-486c-b5e4-2699f5ae6976")
+			(uuid "62e73400-ca12-486c-b5e4-2699f5ae697d")
 		)
 		(pin "7"
-			(uuid "bc498ad2-0dd9-4b9f-b2cb-7f6f7acaa10d")
+			(uuid "bc498ad2-0dd9-4b9f-b2cb-7f6f7acaa115")
 		)
 		(pin "14"
-			(uuid "c03c06af-4871-4079-b6b9-d54174b6f45d")
+			(uuid "c03c06af-4871-4079-b6b9-d54174b6f465")
 		)
 		(pin "2"
-			(uuid "75a2fa3e-c076-4020-b6b1-9b6098d20e5c")
+			(uuid "75a2fa3e-c076-4020-b6b1-9b6098d20e5f")
 		)
 		(pin "3"
-			(uuid "8ea0ab3c-1753-487a-88b2-63b3bc2cf373")
+			(uuid "8ea0ab3c-1753-487a-88b2-63b3bc2cf376")
 		)
 		(pin "4"
-			(uuid "ed920d11-adf9-45b7-b4ff-ed28cc346528")
+			(uuid "ed920d11-adf9-45b7-b4ff-ed28cc34652a")
 		)
 		(pin "5"
-			(uuid "d7dadf47-54cc-4617-a052-a73d1f02f594")
+			(uuid "d7dadf47-54cc-4617-a052-a73d1f02f596")
 		)
 		(instances
 			(project "bse-gs-control-board"
@@ -23741,7 +23849,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4u7 FILM"
+		(property "Value" "1u FILM"
 			(at 153.67 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23752,7 +23860,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm"
 			(at 148.8948 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -23832,7 +23940,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
 			(at 251.46 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -23875,37 +23983,37 @@
 			(uuid "a04f16f4-d3dd-405b-acb7-317df9324397")
 		)
 		(pin "11"
-			(uuid "83e70591-1576-4440-bf3f-3cbb1d6391f3")
+			(uuid "83e70591-1576-4440-bf3f-3cbb1d6391f7")
 		)
 		(pin "12"
-			(uuid "576fadfe-7d59-4312-aada-84fe5349f108")
+			(uuid "576fadfe-7d59-4312-aada-84fe5349f10c")
 		)
 		(pin "13"
-			(uuid "e1e9bbb9-ffbc-47a0-ac54-8918a5313139")
+			(uuid "e1e9bbb9-ffbc-47a0-ac54-8918a531313d")
 		)
 		(pin "4"
-			(uuid "e59d1d7c-3308-48cf-a584-c11d450e4b77")
+			(uuid "e59d1d7c-3308-48cf-a584-c11d450e4b7b")
 		)
 		(pin "5"
-			(uuid "f6a43dff-6d70-478f-9213-af3b56f83f15")
+			(uuid "f6a43dff-6d70-478f-9213-af3b56f83f19")
 		)
 		(pin "6"
-			(uuid "e9575348-d80b-410b-90ad-c33c7c8a493b")
+			(uuid "e9575348-d80b-410b-90ad-c33c7c8a493f")
 		)
 		(pin "8"
-			(uuid "557c09ea-9408-413e-8519-76b3c21566c3")
+			(uuid "557c09ea-9408-413e-8519-76b3c21566c7")
 		)
 		(pin "9"
-			(uuid "4db180c0-eff1-4c42-8083-56d25053a323")
+			(uuid "4db180c0-eff1-4c42-8083-56d25053a327")
 		)
 		(pin "10"
-			(uuid "5aa800d2-cc69-4b7e-8654-401f89bc9bb9")
+			(uuid "5aa800d2-cc69-4b7e-8654-401f89bc9bbd")
 		)
 		(pin "7"
-			(uuid "9410687e-649c-477e-b134-e1ce24c11d4f")
+			(uuid "9410687e-649c-477e-b134-e1ce24c11d52")
 		)
 		(pin "14"
-			(uuid "ecd9675e-763c-4e7c-bd6c-a4f53ad7b9f4")
+			(uuid "ecd9675e-763c-4e7c-bd6c-a4f53ad7b9f7")
 		)
 		(instances
 			(project "bse-gs-control-board"
@@ -24184,7 +24292,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
 			(at 52.07 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -24263,7 +24371,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
 			(at 78.74 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -24341,7 +24449,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
 			(at 54.61 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -24420,7 +24528,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W4.5mm_P5.00mm"
 			(at 150.1648 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -24500,7 +24608,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
 			(at 176.53 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -24534,22 +24642,22 @@
 			)
 		)
 		(pin "10"
-			(uuid "9b1b5a77-f10e-43cf-8e69-ce9f888696b9")
+			(uuid "9b1b5a77-f10e-43cf-8e69-ce9f888696ba")
 		)
 		(pin "11"
-			(uuid "a97d8787-6491-4d59-9c7b-06db65195a8d")
+			(uuid "a97d8787-6491-4d59-9c7b-06db65195a8e")
 		)
 		(pin "12"
-			(uuid "9da3a11e-e0fc-4816-b55d-16dd7e3c4957")
+			(uuid "9da3a11e-e0fc-4816-b55d-16dd7e3c4958")
 		)
 		(pin "8"
-			(uuid "1b3a64e7-4541-42b4-b806-a8f8b232c287")
+			(uuid "1b3a64e7-4541-42b4-b806-a8f8b232c288")
 		)
 		(pin "16"
-			(uuid "7c9b3e5f-5849-456e-b53d-87b585ddaf62")
+			(uuid "7c9b3e5f-5849-456e-b53d-87b585ddaf63")
 		)
 		(pin "9"
-			(uuid "18f3914f-ecc2-487f-8f89-567935d915ff")
+			(uuid "18f3914f-ecc2-487f-8f89-567935d91600")
 		)
 		(pin "4"
 			(uuid "0172412a-bdb9-46d1-be51-d4b0b62f7df6")
@@ -24570,13 +24678,13 @@
 			(uuid "71b73c0f-d7ae-43db-af6b-ecd839dd2c88")
 		)
 		(pin "5"
-			(uuid "d186b584-647a-449b-9895-39bea4017fb3")
+			(uuid "d186b584-647a-449b-9895-39bea4017fb4")
 		)
 		(pin "6"
-			(uuid "7d2fb43c-c3ed-4960-b01d-e3be173cc099")
+			(uuid "7d2fb43c-c3ed-4960-b01d-e3be173cc09a")
 		)
 		(pin "7"
-			(uuid "95e2577c-0c77-4b08-9135-69657674403c")
+			(uuid "95e2577c-0c77-4b08-9135-69657674403d")
 		)
 		(pin "3"
 			(uuid "abf20270-1826-413c-9fd9-34ec65de54ee")
@@ -24622,7 +24730,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 322.58 197.358 90)
 			(hide yes)
 			(show_name no)
@@ -24702,7 +24810,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 81.28 237.998 90)
 			(hide yes)
 			(show_name no)
@@ -24784,7 +24892,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 325.882 208.28 90)
 			(hide yes)
 			(show_name no)
@@ -24866,7 +24974,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 223.2152 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -25026,7 +25134,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
 			(at 166.37 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -25119,7 +25227,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 364.998 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -25199,7 +25307,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 35.56 203.708 90)
 			(hide yes)
 			(show_name no)
@@ -25281,7 +25389,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMA"
+		(property "Footprint" "Diode_SMD:D_SMA_Handsoldering"
 			(at 111.76 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -25440,7 +25548,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 243.078 71.12 90)
 			(hide yes)
 			(show_name no)
@@ -25678,7 +25786,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 325.882 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -25757,7 +25865,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
 			(at 388.62 144.78 0)
 			(hide yes)
 			(show_name no)
