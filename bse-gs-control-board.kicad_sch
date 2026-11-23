@@ -7904,42 +7904,6 @@
 		(at 190.5 137.16)
 		(uuid "eb85603a-242f-47c5-924e-b493c2542b0b")
 	)
-	(bus_entry
-		(at 328.93 146.05)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3fd21286-006f-4aab-9d73-0bd62ecce7ec")
-	)
-	(bus_entry
-		(at 322.58 137.16)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "62ae407f-8f97-40d8-b69a-982797322e07")
-	)
-	(bus_entry
-		(at 322.58 138.43)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f14e7dc-335d-4b02-a77b-791ee2ee2645")
-	)
-	(bus_entry
-		(at 318.77 129.54)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a2c6d780-0564-4f6c-a20c-a8cac900cbc2")
-	)
 	(wire
 		(pts
 			(xy 337.82 119.38) (xy 342.9 119.38)
