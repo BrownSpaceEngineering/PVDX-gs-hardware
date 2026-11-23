@@ -9046,7 +9046,7 @@
 	)
 	(wire
 		(pts
-			(xy 45.72 45.72) (xy 50.8 45.72)
+			(xy 44.45 45.72) (xy 50.8 45.72)
 		)
 		(stroke
 			(width 0)
@@ -9223,16 +9223,6 @@
 			(type default)
 		)
 		(uuid "86d822e9-ac93-4e7d-82b8-fbe13b376695")
-	)
-	(wire
-		(pts
-			(xy 45.72 25.4) (xy 45.72 45.72)
-		)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(uuid "8930c626-5f36-458c-88ae-90e6918556cc")
 	)
 	(wire
 		(pts
@@ -10532,6 +10522,16 @@
 		)
 		(uuid "0bf5dbb2-ce83-4b8e-b3ae-6caa550710f6")
 	)
+	(label "+3V3_J9"
+		(at 44.45 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0f3cc5d3-a3c5-401c-9ffb-fade83f02894")
+	)
 	(label "WDT_STAGE1_OK"
 		(at 189.23 85.09 0)
 		(effects
@@ -11261,6 +11261,16 @@
 			(justify left bottom)
 		)
 		(uuid "d460400e-cae0-4200-81e0-70fd348b65bc")
+	)
+	(label "+3V3_J9"
+		(at 240.03 227.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d9700186-0255-4a51-99ec-e0199347851b")
 	)
 	(label "PA_DRV"
 		(at 306.07 85.09 0)
@@ -12868,83 +12878,6 @@
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "U2")
 					(unit 2)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 240.03 227.33 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "13e3946e-4108-4004-96c5-428763469a91")
-		(property "Reference" "#PWR046"
-			(at 240.03 231.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 243.078 226.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 240.03 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 240.03 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 240.03 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "300d0c34-6702-4682-9e43-855834866d0f")
-		)
-		(instances
-			(project "bse-gs-control-board"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "#PWR046")
-					(unit 1)
 				)
 			)
 		)
